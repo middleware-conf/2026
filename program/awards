@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <base href="https://middleware-conf.github.io/">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0 user-scalable=no">
+  <meta name="description" content="Call for industry papers">
+  <meta name="author" content="Giuseppe Di Modica">
+  <link rel="icon" href="/2026/img/favicon.ico">
+  <title>KEYNOTE 1</title>
+  <meta name="generator" content="Hugo 0.86.0" />
+  <link rel="stylesheet" href="/2026/css/owl.carousel.css" />
+  <link rel="stylesheet" href="/2026/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="/2026/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="/2026/css/ionicons.min.css" />
+  <link rel="stylesheet" href="/2026/css/animate.css" />
+  <link rel="stylesheet" href="/2026/css/syntax.css" />
+  <link rel="stylesheet" href="/2026/css/venobox.css" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/2026/css/style.min.css" integrity="" media="screen">
+  <script src="/2026/js/jquery-1.10.2.min.js"></script>
+  <script src="/2026/js/bootstrap.min.js"></script>
+  <script src="/2026/js/owl.carousel.min.js"></script>
+  <script src="/2026/js/plugins.js"></script>
+  <script src="/2026/js/venobox.min.js"></script>
+  <script src="/2026/js/w3-include-html.js"></script>
+  <!-- Main Script -->
+  <script src="/2026/js/main.min.js"></script>
+  <!-- google analitycs -->
+  <script>
+    (function (i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date(); a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+    ga('create', 'Your ID', 'auto');
+    ga('send', 'pageview');
+  </script>
+</head>
+
+<body onLoad=includeHTML()>
+  <div w3-include-html="/2026/fixed-templates/navbar.html"></div>
+  <section id="global-header"
+    style="background-image: url('/2026/img/Tarragona_City3.png'),url('/2026/img/Tarragona_City3.png');">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block">
+                        <h1>Awards</h1>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="organizing-committee">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-9 col-sm-12">
+
+                    <h3 align="left">Best Paper Award</h3><br>
+                    <b>Aceso: Latency-Aware Geo-Distribution of Microservices for Cost-Effective Carbon Reduction </b>
+                    <br>
+                    Georgia Christofidi (IMDEA Software Institute, Universidad Politécnica de Madrid); Francisco Álvarez-Terribas (Telefonica Research, Universidad Pompeu Fabra); Ioannis Roumpos (IMDEA Software Institute, Universidad Politécnica de Madrid); Nicolas Kourtellis (Keysight Technologies); Jesus Omaña Iglesias (Telefonica Research); Thaleia Dimitra Doudali (IMDEA Software Institute)
+                    <hr>
+
+                    <h3 align="left">Best Student Paper Award</h3><br>
+                    <b>Seeing Through NAT with Ripple: Retrofitting Service Dependency Discovery in Networked Distributed Systems </b>
+                    <br> Diogo Landau, Gijs Blanken (Utrecht University); Jorge Barbosa (LIACC/FEUP); Nishant Saurabh (Utrecht University)
+                    <hr>
+
+                    <h3>Test-of-Time awards</h3>
+                    <br>
+                    <b>
+                        Containers and Virtual Machines at Scale: A Comparative Study
+                     </b>
+                
+                    <br>
+                    Prateek Sharma, Lucas Chaufournier, Prashant Shenoy, (University of Massachusetts Amherst, USA) Y.C. Tay (National University of Singapore, Singapore).
+                    <hr>
+
+                    
+                </div>
+
+              <div class="col-md-3 col-sm-12">
+        <div w3-include-html="/2026/fixed-templates/right-panel.html"></div>
+        <div class="twitter">
+          <a class="twitter-timeline" href="https://twitter.com/AcmMiddleware?lang=en" data-height="250"
+            data-chrome="nofooter" data-link-color="#55acee" data-border-color="#DCDCDC">A Twitter List by
+            TwitterDev</a>
+          <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div w3-include-html="/2026/fixed-templates/sponsors.html"></div>
+  <div w3-include-html="/2026/fixed-templates/footer.html"></div>
+</body>
+
+</html>
+
+</html>
